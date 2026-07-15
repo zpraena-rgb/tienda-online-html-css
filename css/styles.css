@@ -1,0 +1,173 @@
+/*styles.css*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+.fixed {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    z-index: 1000;
+}
+
+/* Nav Styles */
+nav {
+    display: flex;
+    font-size: 16px;
+    align-items: center;
+    justify-content: space-around;
+}
+
+a {
+    text-decoration: none;
+    color: #212429
+}
+
+.menu.izquierda {
+    display: flex;
+    flex: 1;
+    justify-content: flex-start;
+    gap: 2rem;
+}
+
+.menu.centro {
+    display: flex;
+    flex: 3;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.menu.derecha {
+    display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+
+/*nav responsive*/
+@media (max-width: 944px) {
+    .menu.centro {
+        display: none;
+    }
+
+    nav {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 575px) {
+    .menu.centro {
+        display: none;
+    }
+
+     .menu.izquierda {
+        display: flex;
+        flex: 1;
+        justify-content: center;
+        align-items: center;
+    }
+
+     .menu.derecha {
+        display: none;
+    }
+
+    nav {
+        justify-content: space-between;
+    }
+}
+
+/* General Styles */
+
+main {
+    margin-top: 4rem;
+    padding: 1rem;
+}
+
+h2 {
+    font-size: 32px;
+    }
+
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+/*GRID DE PRODUCTOS*/
+
+.productos-grid { 
+display: grid;
+gap: 2rem;
+padding: 1rem;
+grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+font-size: 14px; 
+} 
+
+/*tarjetas de productos*/
+
+article { 
+    padding: 1rem; 
+}
+
+article img { 
+    width: 100%; 
+    height: auto; 
+    object-fit: cover; 
+}
+
+/*información de productos*/
+
+.description {
+display: flex;
+justify-content: space-between; 
+align-items: flex-end;
+}
+
+.description h3 { 
+    font-weight: 400;
+    margin-bottom: 1rem;
+
+}
+
+.description p { 
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Footer Styles */
+footer {
+    display: flex;
+    font-size: 16px;
+    color: #ffffff;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #212429;
+    padding: 1rem;
+ }
+
+.footer p {
+    color: #ffffff;
+}
+
+.footer a {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.telefono {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+ 
+/* Responsive Footer Styles */
+@media (max-width: 944px) {
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+}
